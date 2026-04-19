@@ -1,0 +1,1 @@
+recursive-include shumaispeechsynthesis/sounds *.mp3
